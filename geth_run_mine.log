@@ -1,0 +1,72 @@
+go: downloading github.com/holiman/uint256 v1.3.2
+go: downloading golang.org/x/sync v0.22.0
+go: downloading github.com/davecgh/go-spew v1.1.1
+go: downloading github.com/stretchr/testify v1.12.1
+go: downloading github.com/deckarep/golang-set/v2 v2.6.0
+go: downloading github.com/gofrs/flock v0.12.1
+go: downloading github.com/golang/snappy v1.0.1-0.20260716114414-9ae09f520e93
+go: downloading github.com/VictoriaMetrics/fastcache v1.13.0
+go: downloading github.com/holiman/bloomfilter/v2 v2.0.3
+go: downloading github.com/crate-crypto/go-eth-kzg v1.5.0
+go: downloading github.com/consensys/gnark-crypto v0.18.1
+go: downloading github.com/ethereum/go-bigmodexpfix v0.0.0-20250911101455-f9e208c548ab
+go: downloading golang.org/x/crypto v0.55.0
+go: downloading go.opentelemetry.io/otel v1.46.0
+go: downloading go.opentelemetry.io/otel/trace v1.46.0
+go: downloading golang.org/x/sys v0.47.0
+go: downloading github.com/cockroachdb/pebble v1.1.5
+go: downloading github.com/cockroachdb/pebble/v2 v2.1.4
+go: downloading github.com/zeebo/blake3 v0.2.4
+go: downloading github.com/cespare/xxhash/v2 v2.3.0
+go: downloading github.com/bits-and-blooms/bitset v1.20.0
+go: downloading github.com/go-logr/logr v1.4.4
+go: downloading go.opentelemetry.io/otel/metric v1.46.0
+go: downloading github.com/cockroachdb/errors v1.11.3
+go: downloading github.com/cockroachdb/fifo v0.0.0-20240606204812-0bbfbd93a7ce
+go: downloading github.com/cockroachdb/redact v1.1.5
+go: downloading github.com/cockroachdb/tokenbucket v0.0.0-20230807174530-cc333fc44b06
+go: downloading github.com/prometheus/client_golang v1.16.0
+go: downloading github.com/cockroachdb/crlib v0.0.0-20241112164430-1264a2edc35b
+go: downloading golang.org/x/exp v0.0.0-20230626212559-97b1e661b5df
+go: downloading github.com/ferranbt/fastssz v0.1.4
+go: downloading go.yaml.in/yaml/v3 v3.0.5
+go: downloading github.com/go-logr/stdr v1.2.2
+go: downloading go.opentelemetry.io/auto/sdk v1.2.1
+go: downloading github.com/pkg/errors v0.9.1
+go: downloading github.com/DataDog/zstd v1.5.7
+go: downloading github.com/cockroachdb/logtags v0.0.0-20230118201751-21c54148d20b
+go: downloading github.com/getsentry/sentry-go v0.27.0
+go: downloading github.com/gogo/protobuf v1.3.2
+go: downloading github.com/cockroachdb/swiss v0.0.0-20260820225851-333444432258
+go: downloading github.com/RaduBerinde/axisds v0.1.0
+go: downloading github.com/beorn7/perks v1.0.1
+go: downloading github.com/prometheus/client_model v0.3.0
+go: downloading github.com/prometheus/common v0.42.0
+go: downloading google.golang.org/protobuf v1.36.12
+go: downloading github.com/prometheus/procfs v0.10.1
+go: downloading github.com/klauspost/cpuid/v2 v2.3.0
+go: downloading github.com/kr/pretty v0.3.1
+go: downloading github.com/minio/minlz v1.0.1-0.20250507153514-87eb42fe8882
+go: downloading github.com/RaduBerinde/btreemap v0.0.0-20250419174037-3d62b7205d54
+go: downloading github.com/golang/protobuf v1.5.4
+go: downloading github.com/matttproud/golang_protobuf_extensions v1.0.4
+go: downloading github.com/emicklei/dot v1.6.2
+go: downloading github.com/minio/sha256-simd v1.0.0
+go: downloading github.com/mitchellh/mapstructure v1.4.1
+go: downloading gopkg.in/yaml.v2 v2.4.0
+go: downloading github.com/kr/text v0.2.0
+go: downloading github.com/rogpeppe/go-internal v1.14.1
+go: downloading golang.org/x/text v0.41.0
+go: downloading github.com/klauspost/compress v1.17.11
+=== RUN   TestG1NoLeafAuthority
+    g1_verify_test.go:31: class A (no leaf): cumulativeState=218790
+--- PASS: TestG1NoLeafAuthority (0.00s)
+=== RUN   TestG1LeafEmptyAuthority
+    g1_verify_test.go:48: class B precondition ok: Exist=true Empty=true for 0xfd0810DD14796680f72adf1a371963d0745BCc64
+    g1_verify_test.go:53: class B (leaf exists, EIP-161-empty): cumulativeState=218790
+--- PASS: TestG1LeafEmptyAuthority (0.00s)
+=== RUN   TestG1NonEmptyAuthority
+    g1_verify_test.go:72: class C (non-empty): cumulativeState=35190
+--- PASS: TestG1NonEmptyAuthority (0.00s)
+PASS
+ok  	github.com/ethereum/go-ethereum/core	0.089s

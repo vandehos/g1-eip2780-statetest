@@ -1,0 +1,34 @@
+=== authorization_no_leaf_authority ===
+{"stateRoot": "0x94805575e35c240ef89e7027f57b7209cd106e02c038eb144960570bd8f34bbd"}
+[
+  {
+    "name": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_no_leaf_authority[fork_Amsterdam-state_test]",
+    "pass": true,
+    "stateRoot": "0x94805575e35c240ef89e7027f57b7209cd106e02c038eb144960570bd8f34bbd",
+    "fork": "Amsterdam"
+  }
+]
+exit=0
+=== authorization_existing_empty_authority ===
+{"stateRoot": "0x24967c92797845712e0dedfb036cd96a41905e158f6521845e82ae4953dad640"}
+[
+  {
+    "name": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_empty_authority[fork_Amsterdam-state_test]",
+    "pass": false,
+    "stateRoot": "0x24967c92797845712e0dedfb036cd96a41905e158f6521845e82ae4953dad640",
+    "fork": "Amsterdam",
+    "error": "post state root mismatch: got 24967c92797845712e0dedfb036cd96a41905e158f6521845e82ae4953dad640, want 923c55b52686e2813c7887a2f771bf0fe16a6cca1853865f7a55157e7874ad74"
+  }
+]
+exit=0
+=== authorization_existing_funded_authority ===
+{"stateRoot": "0x1bd6edfdc2d276128e4f17bd4c6bc23d2ac386a5d193cd56894372ac3d942d77"}
+[
+  {
+    "name": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_funded_authority[fork_Amsterdam-state_test]",
+    "pass": true,
+    "stateRoot": "0x1bd6edfdc2d276128e4f17bd4c6bc23d2ac386a5d193cd56894372ac3d942d77",
+    "fork": "Amsterdam"
+  }
+]
+exit=0

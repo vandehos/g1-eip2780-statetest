@@ -1,0 +1,25 @@
+=== RUN   TestG1Dump
+    g1_dump_test.go:68: fixture /home/hatch/workspace/g1-verify/statetest/fixtures/state_tests/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_no_leaf_authority.json
+    g1_dump_test.go:69:   test      tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_no_leaf_authority[fork_Amsterdam-state_test]
+    g1_dump_test.go:70:   fork      Amsterdam index 0
+    g1_dump_test.go:71:   gasUsed   geth=250606 fixture=250606 diff=0
+    g1_dump_test.go:72:   postRoot  geth=94805575e35c240ef89e7027f57b7209cd106e02c038eb144960570bd8f34bbd fixture=94805575e35c240ef89e7027f57b7209cd106e02c038eb144960570bd8f34bbd match=true
+    g1_dump_test.go:73:   sender    0xF6C3A9EdC1aFA0aD5b720e4d42E1437C43D3B3fF balance=999999999999999999998245758 nonce=1
+    g1_dump_test.go:74:   authority 0xc0F6DC9E5836F54CAadbf59Cc69346C508E1992B nonce=1 code=ef010037f536464af59c8d7358cae965f92cbeadd58dcb storage0=0000000000000000000000000000000000000000000000000000000000000000
+    g1_dump_test.go:68: fixture /home/hatch/workspace/g1-verify/statetest/fixtures/state_tests/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_existing_empty_authority.json
+    g1_dump_test.go:69:   test      tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_empty_authority[fork_Amsterdam-state_test]
+    g1_dump_test.go:70:   fork      Amsterdam index 0
+    g1_dump_test.go:71:   gasUsed   geth=250606 fixture=67006 diff=183600
+    g1_dump_test.go:72:   postRoot  geth=24967c92797845712e0dedfb036cd96a41905e158f6521845e82ae4953dad640 fixture=923c55b52686e2813c7887a2f771bf0fe16a6cca1853865f7a55157e7874ad74 match=false
+    g1_dump_test.go:73:   sender    0xF6C3A9EdC1aFA0aD5b720e4d42E1437C43D3B3fF balance=999999999999999999998245758 nonce=1
+    g1_dump_test.go:74:   authority 0xc0F6DC9E5836F54CAadbf59Cc69346C508E1992B nonce=1 code=ef010037f536464af59c8d7358cae965f92cbeadd58dcb storage0=0000000000000000000000000000000000000000000000000000000000000001
+    g1_dump_test.go:68: fixture /home/hatch/workspace/g1-verify/statetest/fixtures/state_tests/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_existing_funded_authority.json
+    g1_dump_test.go:69:   test      tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_funded_authority[fork_Amsterdam-state_test]
+    g1_dump_test.go:70:   fork      Amsterdam index 0
+    g1_dump_test.go:71:   gasUsed   geth=67006 fixture=67006 diff=0
+    g1_dump_test.go:72:   postRoot  geth=1bd6edfdc2d276128e4f17bd4c6bc23d2ac386a5d193cd56894372ac3d942d77 fixture=1bd6edfdc2d276128e4f17bd4c6bc23d2ac386a5d193cd56894372ac3d942d77 match=true
+    g1_dump_test.go:73:   sender    0xF6C3A9EdC1aFA0aD5b720e4d42E1437C43D3B3fF balance=999999999999999999999530958 nonce=1
+    g1_dump_test.go:74:   authority 0xF36aFEF4dCb45e52f80cb039335952F77Cec8960 nonce=1 code=ef010037f536464af59c8d7358cae965f92cbeadd58dcb storage0=0000000000000000000000000000000000000000000000000000000000000000
+--- PASS: TestG1Dump (0.02s)
+PASS
+ok  	github.com/ethereum/go-ethereum/tests	0.026s

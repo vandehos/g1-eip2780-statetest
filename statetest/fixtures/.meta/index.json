@@ -1,0 +1,72 @@
+{
+  "root_hash": "0x288158989d19887df1416cd8def7d25e318b2965749cad86f0e43f34e700ca51",
+  "created_at": "2026-11-28T13:13:07.015887",
+  "test_count": 9,
+  "forks": ["Amsterdam"],
+  "fixture_formats": ["blockchain_test", "blockchain_test_engine", "state_test"],
+  "test_cases": [
+    {
+      "id": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_empty_authority[fork_Amsterdam-blockchain_test_engine_from_state_test]",
+      "fixture_hash": "0x91c5ad784af4569f1ba8356e6367200c0109cdef893c5d4aa67feb31760a35aa",
+      "fork": "Amsterdam",
+      "format": "blockchain_test_engine",
+      "json_path": "blockchain_tests_engine/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_existing_empty_authority.json"
+    },
+    {
+      "id": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_empty_authority[fork_Amsterdam-blockchain_test_from_state_test]",
+      "fixture_hash": "0xbf0a8ffab98d09e2dca93e4b34b12f42ad011220bdda8163b07fed5c81155036",
+      "fork": "Amsterdam",
+      "format": "blockchain_test",
+      "json_path": "blockchain_tests/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_existing_empty_authority.json"
+    },
+    {
+      "id": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_empty_authority[fork_Amsterdam-state_test]",
+      "fixture_hash": "0xbcd084c6e4d1a29534f8d40f0294e5d726f198d3e9cfdfd38a93a1aa975aa3f0",
+      "fork": "Amsterdam",
+      "format": "state_test",
+      "json_path": "state_tests/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_existing_empty_authority.json"
+    },
+    {
+      "id": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_funded_authority[fork_Amsterdam-blockchain_test_engine_from_state_test]",
+      "fixture_hash": "0xd0f0c37e233408426635b77f92c81e1835acc7e39b3a4c7a3602f0d8ef86453d",
+      "fork": "Amsterdam",
+      "format": "blockchain_test_engine",
+      "json_path": "blockchain_tests_engine/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_existing_funded_authority.json"
+    },
+    {
+      "id": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_funded_authority[fork_Amsterdam-blockchain_test_from_state_test]",
+      "fixture_hash": "0x9aca50aa34f61338a8919d928c087235cd008576d11404d28528f3fe0ee72af9",
+      "fork": "Amsterdam",
+      "format": "blockchain_test",
+      "json_path": "blockchain_tests/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_existing_funded_authority.json"
+    },
+    {
+      "id": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_funded_authority[fork_Amsterdam-state_test]",
+      "fixture_hash": "0xf7733c233db1ff12140345b97ce48cab973c133b8a0371edc9a5fc81caa8a0e8",
+      "fork": "Amsterdam",
+      "format": "state_test",
+      "json_path": "state_tests/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_existing_funded_authority.json"
+    },
+    {
+      "id": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_no_leaf_authority[fork_Amsterdam-blockchain_test_engine_from_state_test]",
+      "fixture_hash": "0xff105f64a6ec581a0ce8242287ddd2b5177bee3f9022e9e77c5c2987e2d203c1",
+      "fork": "Amsterdam",
+      "format": "blockchain_test_engine",
+      "json_path": "blockchain_tests_engine/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_no_leaf_authority.json"
+    },
+    {
+      "id": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_no_leaf_authority[fork_Amsterdam-blockchain_test_from_state_test]",
+      "fixture_hash": "0xa48126afda0984b08849a7eb7097cb4c5acd9483741bcabdd463c6a674128593",
+      "fork": "Amsterdam",
+      "format": "blockchain_test",
+      "json_path": "blockchain_tests/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_no_leaf_authority.json"
+    },
+    {
+      "id": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_no_leaf_authority[fork_Amsterdam-state_test]",
+      "fixture_hash": "0xe27d78e8d94d5241853f540c2867a6f6c37746e91e4c0deb40b180c65a62acab",
+      "fork": "Amsterdam",
+      "format": "state_test",
+      "json_path": "state_tests/for_amsterdam/amsterdam/eip2780_reduce_intrinsic_tx_gas/g1_existing_empty_authority/authorization_no_leaf_authority.json"
+    }
+  ]
+}

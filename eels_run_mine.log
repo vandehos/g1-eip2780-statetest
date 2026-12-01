@@ -1,0 +1,5 @@
+A no-leaf      : authority=7e5f4552091a69125d5dfcb7b8c2659029395bdf state_gas=218790 execution_gas=9000 spilled=0
+B leaf-but-empty: authority=2b5ad5c4795c026514f8317c7a215e218dccd6cf state_gas=35190 execution_gas=9000 spilled=0
+C non-empty     : authority=6813eb9362372eef6200f3b1dbc3f819671cba69 state_gas=35190 execution_gas=9000 spilled=0
+EELS diff B-A state_gas = -183600 (expect -183600)
+EELS diff C-B state_gas = 0 (expect 0)

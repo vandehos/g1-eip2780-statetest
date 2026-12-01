@@ -1,0 +1,33 @@
+=== authorization_no_leaf_authority ===
+{"stateRoot": "0x94805575e35c240ef89e7027f57b7209cd106e02c038eb144960570bd8f34bbd"}
+[
+    {
+        "stateRoot": "0x94805575e35c240ef89e7027f57b7209cd106e02c038eb144960570bd8f34bbd",
+        "fork": "Amsterdam",
+        "name": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_no_leaf_authority[fork_Amsterdam-state_test]",
+        "pass": true
+    }
+]
+exit=0
+=== authorization_existing_empty_authority ===
+{"stateRoot": "0x923c55b52686e2813c7887a2f771bf0fe16a6cca1853865f7a55157e7874ad74"}
+[
+    {
+        "stateRoot": "0x923c55b52686e2813c7887a2f771bf0fe16a6cca1853865f7a55157e7874ad74",
+        "fork": "Amsterdam",
+        "name": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_empty_authority[fork_Amsterdam-state_test]",
+        "pass": true
+    }
+]
+exit=0
+=== authorization_existing_funded_authority ===
+{"stateRoot": "0x1bd6edfdc2d276128e4f17bd4c6bc23d2ac386a5d193cd56894372ac3d942d77"}
+[
+    {
+        "stateRoot": "0x1bd6edfdc2d276128e4f17bd4c6bc23d2ac386a5d193cd56894372ac3d942d77",
+        "fork": "Amsterdam",
+        "name": "tests/amsterdam/eip2780_reduce_intrinsic_tx_gas/test_g1_existing_empty_authority.py::test_authorization_existing_funded_authority[fork_Amsterdam-state_test]",
+        "pass": true
+    }
+]
+exit=0
